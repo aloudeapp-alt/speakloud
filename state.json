@@ -1,7 +1,6 @@
 {
   "topic_index_morning": 10,
   "recent_openings": [
-    "The office is not dying. It",
     "Every yes is a no to",
     "Why do you freeze when speaking",
     "You become a slightly different person",
@@ -40,9 +39,10 @@
     "Stop translating English in your head.",
     "Your English mistakes are actually helping",
     "Do you know why you freeze",
-    "The worst thing you can say"
+    "The worst thing you can say",
+    "Do you know why you freeze"
   ],
   "topic_index_afternoon": 6,
-  "topic_index_evening": 7,
+  "topic_index_evening": 8,
   "topic_index_noon": 7
 }
