@@ -1,7 +1,6 @@
 {
   "topic_index_morning": 11,
   "recent_openings": [
-    "Why do you freeze when speaking",
     "You become a slightly different person",
     "Every yes is a no to",
     "Silence is the most underrated speaking",
@@ -40,9 +39,10 @@
     "Do you know why you freeze",
     "The worst thing you can say",
     "Do you know why you freeze",
-    "Do you know why you freeze"
+    "Do you know why you freeze",
+    "The worst thing you can say"
   ],
   "topic_index_afternoon": 6,
   "topic_index_evening": 8,
-  "topic_index_noon": 7
+  "topic_index_noon": 8
 }
