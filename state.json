@@ -1,7 +1,6 @@
 {
   "topic_index_morning": 11,
   "recent_openings": [
-    "Every yes is a no to",
     "Silence is the most underrated speaking",
     "Your morning coffee is not about",
     "We buy the feeling, not the",
@@ -40,9 +39,10 @@
     "Do you know why you freeze",
     "Do you know why you freeze",
     "The worst thing you can say",
-    "Your English mistakes are actually helping"
+    "Your English mistakes are actually helping",
+    "Do you know why you freeze"
   ],
   "topic_index_afternoon": 7,
-  "topic_index_evening": 8,
+  "topic_index_evening": 9,
   "topic_index_noon": 8
 }
