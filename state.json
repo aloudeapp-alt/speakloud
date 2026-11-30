@@ -1,7 +1,6 @@
 {
   "topic_index_morning": 12,
   "recent_openings": [
-    "Your morning coffee is not about",
     "We buy the feeling, not the",
     "People decide about you before you",
     "Why do you forget words you",
@@ -40,9 +39,10 @@
     "The worst thing you can say",
     "Your English mistakes are actually helping",
     "Do you know why you freeze",
-    "The worst thing you can say"
+    "The worst thing you can say",
+    "Stop translating English in your head."
   ],
   "topic_index_afternoon": 7,
   "topic_index_evening": 9,
-  "topic_index_noon": 8
+  "topic_index_noon": 9
 }
