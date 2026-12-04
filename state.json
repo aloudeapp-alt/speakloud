@@ -1,7 +1,6 @@
 {
   "topic_index_morning": 15,
   "recent_openings": [
-    "Your morning coffee is not about",
     "Your English mistakes are actually helping",
     "The worst thing you can say",
     "The worst thing you can say",
@@ -40,9 +39,10 @@
     "Do you know why you freeze",
     "Your English mistakes are actually helping",
     "The worst thing you can say",
+    "Stop translating English in your head.",
     "Stop translating English in your head."
   ],
   "topic_index_afternoon": 10,
   "topic_index_evening": 12,
-  "topic_index_noon": 11
+  "topic_index_noon": 12
 }
