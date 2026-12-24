@@ -1,7 +1,6 @@
 {
   "topic_index_morning": 5,
   "recent_openings": [
-    "Do you know why you freeze",
     "The worst thing you can say",
     "Stop translating English in your head.",
     "Stop translating English in your head.",
@@ -40,9 +39,10 @@
     "Why do you freeze when speaking",
     "People decide about you before you",
     "Remote work gave us time and",
-    "Why does your English sound different"
+    "Why does your English sound different",
+    "Your morning coffee is not about"
   ],
   "topic_index_afternoon": 30,
   "topic_index_evening": 2,
-  "topic_index_noon": 1
+  "topic_index_noon": 2
 }
