@@ -2,7 +2,6 @@
   "topic_index_morning": 6,
   "recent_openings": [
     "Stop translating English in your head.",
-    "Stop translating English in your head.",
     "Do you know why you freeze",
     "Your English mistakes are actually helping",
     "Do you know why you freeze",
@@ -40,9 +39,10 @@
     "Your morning coffee is not about",
     "Your voice changes when you're nervous.",
     "The worst thing you can say",
-    "Your first hour decides your whole"
+    "Your first hour decides your whole",
+    "Why do you forget words you"
   ],
   "topic_index_afternoon": 1,
   "topic_index_evening": 3,
-  "topic_index_noon": 2
+  "topic_index_noon": 3
 }
