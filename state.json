@@ -1,7 +1,6 @@
 {
   "topic_index_morning": 7,
   "recent_openings": [
-    "Do you know why you freeze",
     "The worst thing you can say",
     "The worst thing you can say",
     "Do you know why you freeze",
@@ -40,9 +39,10 @@
     "Remote work gave us time and",
     "AI will not replace you. Someone",
     "Stop saying sorry when you speak",
-    "Travelling alone is not lonely. It"
+    "Travelling alone is not lonely. It",
+    "The worst thing you can say"
   ],
-  "topic_index_afternoon": 2,
+  "topic_index_afternoon": 3,
   "topic_index_evening": 4,
   "topic_index_noon": 4
 }
